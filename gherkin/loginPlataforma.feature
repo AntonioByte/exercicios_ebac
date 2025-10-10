@@ -10,16 +10,12 @@
 
 
             Cenário: Realizar login na Ebac-Shop com sucesso
-
-            Quando inserir o "usuário"
-            E a "senha"
+            Quando inserir o "usuário" e a "senha"
             Então o usuário será direcionado para a tela de checkout
 
 
             Esquema do Cenário: Realizar login na Ebac-Shop dados inválidos
-
-            Quando inserir o <usuario>
-            E a <senha>
+            Quando inserir o <usuario> e a <senha>
             Então apresentará a <mensagem>
 
             Exemplos:

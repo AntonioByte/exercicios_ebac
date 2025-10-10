@@ -5,19 +5,9 @@
             Quero fazer concluir meu cadastro
             Para finalizar minha compra
 
-
             Esquema do Cenário: Concluir cadastro
-
             Dado que um novo usuário esteja concluindo uma compra
-            Quando preencher o campo <nome>
-            E  o campo <sobreNome>
-            E  o campo <pais>
-            E  o campo <endereco>
-            E  o campo <estado>
-            E  o campo <cidade>
-            E  o campo <cep>
-            E  o campo <telefone>
-            E  o campo <email>
+            Quando preencher os campos <nome>, <sobreNome>, <pais>, <endereco>, <estado>, <cidade>, <cep>, <telefone>, <email>
             E clicar no botão "FINALIZAR COMPRA"
             Então apresentará <mensagem>
 
